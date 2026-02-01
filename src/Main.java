@@ -6,7 +6,6 @@ public class Main {
 
         Scanner scanner = new Scanner(System.in);
 
-
         //1. number Squared
         System.out.print("Input number: ");
         while (!scanner.hasNextInt()) {
